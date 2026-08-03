@@ -1,0 +1,12 @@
+{
+  "name": "prompt-hasher",
+  "version": "0.1.0",
+  "description": "Normalize prompt files and print stable SHA-256 digests.",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "hash": "node --experimental-strip-types src/cli.ts"
+  },
+  "author": "Ethan Bennett",
+  "license": "MIT"
+}
